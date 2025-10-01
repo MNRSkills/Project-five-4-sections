@@ -1,0 +1,26 @@
+<mjml>
+  <mj-body>
+    <mj-section background-color="#f0f0f0"  padding="20px">
+      <mj-column>
+        <mj-text align="center" font-style="italic" font-size="20px" color="#626262">My Company</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#f0f0f0" padding="20px">
+      <mj-column width="75%" background-color="black" padding="20px">
+        <mj-text color="white" font-weight="bold" font-size="30px" font-style="italic" >Call To Action</mj-text>
+        <mj-text color="white" font-size="16px">Redeem points to play our instant win game that gives you a shot at winning a gift card worth up to $100</mj-text>
+        <mj-button background-color="#f45e43" color="white" font-size="16px" width="60%" padding="20px" href="https://www.example.com">Play Now</mj-button>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#f0f0f0" padding="20px">
+      <mj-column>
+        <mj-text>Section 3 one more to go</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#f0f0f0" padding="20px">
+      <mj-column>
+        <mj-text>Section 4 and more</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

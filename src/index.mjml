@@ -17,7 +17,7 @@
         <mj-image
          src="https://via.placeholder.com/150"
          alt=""
-         width="20px" />
+         width="30px" />
         <mj-text>This is section 3</mj-text>
         
       </mj-column>
@@ -25,20 +25,26 @@
       <mj-image
          src="https://via.placeholder.com/150"
          alt=""
-         width="20px" />
+         width="30px" />
         <mj-text>This is section 3</mj-text>
       </mj-column>
       <mj-column width="25%">
       <mj-image
          src="https://via.placeholder.com/150"
          alt=""
-         width="20px" />
+         width="30px" />
         <mj-text>This is section 3</mj-text>        \
       </mj-column>
     </mj-section>
     <mj-section background-color="#f0f0f0" padding="20px">
       <mj-column>
-        <mj-text>Section footer</mj-text>
+      <mj-image
+         src=""
+         alt=""
+         width="" />
+        <mj-text>Section footer
+        
+        SHoudl i waste my time trying to do this</mj-text>
       </mj-column>
     </mj-section>
   </mj-body>

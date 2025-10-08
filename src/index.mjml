@@ -13,13 +13,32 @@
       </mj-column>
     </mj-section>
     <mj-section background-color="#f0f0f0" padding="20px">
-      <mj-column>
-        <mj-text>Section 3 one more to go</mj-text>
+      <mj-column width="25%">
+        <mj-image
+         src="https://via.placeholder.com/150"
+         alt=""
+         width="20px" />
+        <mj-text>This is section 3</mj-text>
+        
+      </mj-column>
+      <mj-column width="25%">
+      <mj-image
+         src="https://via.placeholder.com/150"
+         alt=""
+         width="20px" />
+        <mj-text>This is section 3</mj-text>
+      </mj-column>
+      <mj-column width="25%">
+      <mj-image
+         src="https://via.placeholder.com/150"
+         alt=""
+         width="20px" />
+        <mj-text>This is section 3</mj-text>        \
       </mj-column>
     </mj-section>
     <mj-section background-color="#f0f0f0" padding="20px">
       <mj-column>
-        <mj-text>Section 4 and more</mj-text>
+        <mj-text>Section footer</mj-text>
       </mj-column>
     </mj-section>
   </mj-body>
